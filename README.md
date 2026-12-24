@@ -5,10 +5,11 @@ A festive endless runner for Odoo people. Help Rex sprint through the snow, coll
 ![Rex running past a Christmas tree towards a CRM module, a gold star and a stack of Excel sheets](screen2.png)
 
 ## Play the game
-
+For Online 
+hosted in githubpages : https://jeevan-smartltd.github.io/odoosaur/
 There is nothing to install, and it works offline.
-
-1. Open [`odoo-rex.html`](odoo-rex.html) in this repo.
+For Offline 
+1. Open [`inxed.html`](index.html) in this repo.
 2. Click the **Download raw file** button (the download arrow at the top right of the file).
 3. Find the file in your **Downloads** folder and double-click it. It opens in your browser.
 4. Click **Start running**, or press **Space**.
