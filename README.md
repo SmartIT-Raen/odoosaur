@@ -9,7 +9,7 @@ For Online
 hosted in githubpages : https://jeevan-smartltd.github.io/odoosaur/
 There is nothing to install, and it works offline.
 For Offline 
-1. Open [`inxed.html`](index.html) in this repo.
+1. Open [`index.html`](index.html) in this repo.
 2. Click the **Download raw file** button (the download arrow at the top right of the file).
 3. Find the file in your **Downloads** folder and double-click it. It opens in your browser.
 4. Click **Start running**, or press **Space**.
